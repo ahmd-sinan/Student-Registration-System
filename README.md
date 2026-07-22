@@ -29,6 +29,29 @@ A robust, full-stack web application designed to handle student course registrat
 
 ---
 
+## 📂 Project Structure
+
+```text
+Student-Registration-System/
+│
+├── app.py                 # Main Python Flask application & routing logic
+├── requirements.txt       # Project dependencies (Flask)
+├── .gitignore             # Git ignore rules for clean commits
+├── README.md              # Project documentation
+│
+├── static/                # Static assets folder
+│   └── error.png          # Graphic used on the custom error page
+│
+└── templates/             # HTML Jinja2 templates (View layer)
+    ├── layout.html        # Base HTML structure shared across all pages
+    ├── index.html         # Homepage and Student Registration form
+    ├── registrants.html   # Live data table of all registered students
+    ├── deregister.html    # Secure deletion interface
+    └── error.html         # Custom validation and error handling UI
+```
+
+---
+
 ##  Installation & Local Setup
 
 To run this project on your local machine, follow these steps:
