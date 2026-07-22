@@ -1,0 +1,38 @@
+{% extends "layout.html" %}
+
+{% block body %}
+
+    <h1> Deregister Student</h1>
+    <table style="width: 50%; border-collapse: collapse;">
+        <thead style="text-align: left;">
+            <tr>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Course</th>
+            </tr>
+        </thead>
+        <tbody style="text-align: left;">
+            {% for student in students %}
+                <tr>
+                    <td>{{ student["name"] }}</td>
+                    <td>{{ student["department"] }}</td>
+                    <td>{{ student["course"] }}</td>
+                    <td>
+                        <form action="/deregister" method="POST">
+                            <input name="id" type="hidden" value="{{ student['id'] }}">
+                            <button style="background-color: red; color: white;" type="submit">Deregister</button>
+                        </form>
+                    </td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    <br><br>
+
+    <div style="margin-top: 20px;">
+        <form action="/registrants" method="GET">
+            <button type="submit">Back</button>
+        </form>
+    </div>
+
+{% endblock %}

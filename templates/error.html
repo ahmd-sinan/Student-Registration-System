@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+
+{% block body %}
+
+    <h1 style="color: red;">Error!</h1>
+    <p>{{ message }}</p>
+    <img alt="Error" src="static/error.png"><br><br>
+    <form action="/" method="GET" style="margin-top: 20px;">
+        <button type="submit">Back to Home</button>
+    </form>
+
+{% endblock %}

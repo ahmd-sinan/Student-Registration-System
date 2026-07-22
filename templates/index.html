@@ -1,0 +1,26 @@
+{% extends "layout.html" %}
+
+{% block body %}
+
+    <h1 style="color: red"> Students Registration System </h1>
+    <form style="display: inline-block; text-align: left;" action="/register" method="POST" >
+        <input autocomplete="off" autofocus name="name" placeholder="Name" type="text">
+        
+        <h3>Select Department:</h3>
+            {% for department in departments %}
+                <input style="text-align: left;" type="radio" name="department" value="{{ department }}"> {{ department }}<br>
+            {% endfor %}
+        <br><br>
+
+        <h3>Select Courses:</h3>
+        <div style="display: inline-block; text-align: left;">
+            {% for course in courses %}
+                <input style="text-align: left;" type="checkbox" name="course" value="{{ course }}"> {{ course }}<br>
+            {% endfor %}
+        </div>
+        <br><br>
+
+        <button style="background-color: #4CAF50; color: white;" type="submit">Register</button>
+    </form>
+
+{% endblock %}
