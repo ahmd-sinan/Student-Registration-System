@@ -79,7 +79,7 @@ Open your web browser and navigate to: http://127.0.0.1:5000/
 
 
 **Note:** The SQLite database (`students.db`) and its required tables will automatically generate upon running the app for the first time thanks to the built-in `init_db()` auto-build function!
-
+:D
 
 ## Developed By
 ***Ahamed Sinan***
